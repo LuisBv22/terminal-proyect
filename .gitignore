@@ -1,0 +1,54 @@
+# Personal Claude Code preferences (not shared with team)
+CLAUDE.local.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+.next/
+dist/
+.env
+.env.local
+.env.*.local
+
+# ML artifacts
+ml/artifacts/
+*.pkl
+*.joblib
+*.h5
+*.ckpt
+
+# Data (usually large or sensitive)
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
